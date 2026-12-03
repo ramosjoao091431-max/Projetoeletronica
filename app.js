@@ -102,7 +102,7 @@ onValue(vagasRef, (snapshot) => {
 
     atualizarContadores();
 
-}, (erro) => {
+, (erro) => {
 
     console.error("Erro ao ler vagas:", erro);
 
